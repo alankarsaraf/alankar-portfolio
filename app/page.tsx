@@ -2,7 +2,8 @@ import Link from "next/link";
 import { ROLES } from "../lib/schema";
 import Background from "./components/Background";
 import Example from "./components/Example";
-import Picture, { Flow } from "./components/Picture";
+import OwnProjects from "./components/OwnProjects";
+import Picture from "./components/Picture";
 import Portrait from "./components/Portrait";
 import Posts from "./components/Posts";
 import Proof from "./components/Proof";
@@ -70,18 +71,7 @@ export default function Home() {
         <section className="wrap">
           <h2>{home.ownTitle}</h2>
           <p className="lead">{home.ownText}</p>
-          <div className="projects">
-            {own.map((p) => (
-              <article key={p.slug}>
-                <h3><Link href={`/projects/${p.slug}`}>{p.name}</Link></h3>
-                <p className="muted">{p.status}</p>
-                <p>{p.summary}</p>
-                <Flow p={p} />
-                <p className="muted">Built with {p.tags.join(", ")}</p>
-              </article>
-            ))}
-          </div>
-          <p className="btns"><Link className="btn line" href="/projects">See all projects</Link></p>
+          <OwnProjects projects={own} />
         </section>
       )}
 

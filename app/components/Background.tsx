@@ -2,7 +2,9 @@
 
 import { useEffect, useRef, useState } from "react";
 
-type Scene = { c: CanvasRenderingContext2D; w: number; h: number; t: number; x: number; y: number; reach: number; phase: number };
+import { chat, clinic, docs, jobs } from "./scenes";
+
+export type Scene = { c: CanvasRenderingContext2D; w: number; h: number; t: number; x: number; y: number; reach: number; phase: number };
 
 const smooth = (n: number) => { const x = Math.min(1, Math.max(0, n)); return x * x * (3 - 2 * x); };
 const rand = (a: number, b: number) => Math.abs(Math.sin(a * 127.1 + b * 311.7) * 43758.5) % 1;
@@ -198,15 +200,18 @@ function steps(s: Scene) {
 
 const looks: Record<string, (s: Scene) => void> = {
   "Neat rows": rows, Untangle: untangle, "Process map": process, "Sprint board": board, "Soft colour": colour, Steps: steps,
+  "Chat and budget": chat, "Job filter": jobs, "Clinic day": clinic, "Linked documents": docs,
 };
 
-export default function Background({ look, step = 0 }: { look: string; step?: number }) {
+export default function Background({ look, step = 0, stopped }: { look: string; step?: number; stopped?: boolean }) {
   const ref = useRef<HTMLCanvasElement>(null);
   const time = useRef(4);
   const goalStep = useRef(step);
   const phase = useRef(step);
   const redraw = useRef(() => {});
-  const [paused, setPaused] = useState(false);
+  // With "stopped" the parent owns the pause button; otherwise this shows its own.
+  const [own, setPaused] = useState(false);
+  const paused = stopped ?? own;
 
   useEffect(() => {
     goalStep.current = step;
@@ -287,7 +292,7 @@ export default function Background({ look, step = 0 }: { look: string; step?: nu
   return (
     <>
       <canvas ref={ref} className="marks" aria-hidden="true" />
-      <button type="button" className="motion" onClick={() => setPaused(!paused)}>{paused ? "Play background" : "Pause background"}</button>
+      {stopped === undefined && <button type="button" className="motion" onClick={() => setPaused(!paused)}>{paused ? "Play background" : "Pause background"}</button>}
     </>
   );
 }

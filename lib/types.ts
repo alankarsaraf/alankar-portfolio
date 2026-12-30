@@ -3,6 +3,7 @@ export type Project = {
   summary: string; result: string; tags: string[]; flow: string[]; details: string;
   image: string; demo: string; github: string; website: string;
   picture: "none" | "squares" | "bar" | "flags"; value: number; total: number; caption: string;
+  scene: "none" | "Chat and budget" | "Job filter" | "Clinic day" | "Linked documents";
   featured: boolean; draft: boolean;
 };
 export type Post = {

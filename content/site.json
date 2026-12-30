@@ -76,7 +76,7 @@
   "projects": [
     {
       "slug": "commerce-agents",
-      "name": "Agents that run the store’s back office",
+      "name": "Agents That Run the Store’s Back Office",
       "kind": "Work",
       "status": "",
       "where": "Infosys Equinox, a digital commerce platform",
@@ -97,12 +97,13 @@
       "value": 27,
       "total": 27,
       "caption": "One square per admin microservice. All 27 are covered.",
+      "scene": "none",
       "featured": true,
       "draft": false
     },
     {
       "slug": "catalogue-genai",
-      "name": "GenAI for the people who fill the catalogue",
+      "name": "GenAI for the People Who Fill the Catalogue",
       "kind": "Work",
       "status": "",
       "where": "Infosys Equinox",
@@ -123,12 +124,13 @@
       "value": 70,
       "total": 100,
       "caption": "Manual effort on catalogue content, at best",
+      "scene": "none",
       "featured": true,
       "draft": false
     },
     {
       "slug": "release-delivery",
-      "name": "Getting releases over the line",
+      "name": "Getting Releases Over the Line",
       "kind": "Work",
       "status": "",
       "where": "Infosys, for 7+ clients",
@@ -150,12 +152,13 @@
       "value": 20,
       "total": 20,
       "caption": "One flag per go-live. I stopped at 20.",
+      "scene": "none",
       "featured": true,
       "draft": false
     },
     {
       "slug": "proposals",
-      "name": "Proposals that turned into projects",
+      "name": "Proposals That Turned Into Projects",
       "kind": "Work",
       "status": "",
       "where": "NeoSOFT Technologies",
@@ -176,12 +179,13 @@
       "value": 8,
       "total": 10,
       "caption": "8 in 10 proposals became projects.",
+      "scene": "none",
       "featured": true,
       "draft": false
     },
     {
       "slug": "expense-agent",
-      "name": "Expense agent",
+      "name": "Expense Agent",
       "kind": "Personal",
       "status": "Live, in daily use",
       "where": "",
@@ -208,12 +212,13 @@
       "value": 0,
       "total": 0,
       "caption": "",
+      "scene": "Chat and budget",
       "featured": true,
       "draft": false
     },
     {
       "slug": "job-agent",
-      "name": "Job agent",
+      "name": "Job Agent",
       "kind": "Personal",
       "status": "Working, still growing",
       "where": "",
@@ -239,12 +244,13 @@
       "value": 0,
       "total": 0,
       "caption": "",
+      "scene": "Job filter",
       "featured": true,
       "draft": false
     },
     {
       "slug": "clinic-management",
-      "name": "Clinic management system",
+      "name": "Clinic Management System",
       "kind": "Personal",
       "status": "Deployed",
       "where": "",
@@ -269,6 +275,7 @@
       "value": 0,
       "total": 0,
       "caption": "",
+      "scene": "Clinic day",
       "featured": true,
       "draft": false
     },
@@ -301,6 +308,7 @@
       "value": 0,
       "total": 0,
       "caption": "",
+      "scene": "Linked documents",
       "featured": true,
       "draft": false
     }

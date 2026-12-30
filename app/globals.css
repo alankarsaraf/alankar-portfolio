@@ -144,6 +144,19 @@ tbody th { width: 34%; font-weight: 700; }
 .flow li { flex: 1; display: grid; align-items: center; min-height: 72px; padding: 8px 8px 8px 22px; background: var(--yellow); font-size: 0.9375rem; line-height: 1.25; clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 0 100%, 12px 50%); }
 .flow li:first-child { padding-left: 12px; clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 0 100%); }
 
+/* Personal projects: a moving scene on top, the words on a white card below */
+.own { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 44px; }
+.own article { --ground: var(--lilac); position: relative; isolation: isolate; overflow: clip; display: flex; flex-direction: column; padding: 210px 14px 14px; border-radius: 6px; background: var(--ground); }
+.own [data-scene="Chat and budget"] { --ground: var(--yellow); }
+.own [data-scene="Clinic day"] { --ground: #ffb8ca; }
+.own [data-scene="Linked documents"] { --ground: var(--plum); }
+.own [data-scene="none"] { padding-top: 14px; }
+.own .marks { font-family: var(--display), sans-serif; }
+.own article > div { flex: 1; display: flex; flex-direction: column; padding: clamp(18px, 2vw, 26px); border-radius: 3px; background: var(--white); }
+.own p { margin-bottom: 14px; }
+.own p:last-child { margin-bottom: 0; }
+.pausebtn { min-height: 48px; padding: 0 12px; }
+
 /* Experience */
 main > .jobs { background: #f4f0f9; }
 .jobs .lead { margin-bottom: 40px; }
@@ -237,7 +250,7 @@ h2 > a:hover, h3 > a:hover { color: var(--ins); }
 .trap { position: absolute; left: -9999px; }
 
 @media (max-width: 900px) {
-  .hero .wrap, .case, .projects, .grid, .detail, .split, .example { grid-template-columns: minmax(0, 1fr); }
+  .hero .wrap, .case, .projects, .own, .grid, .detail, .split, .example { grid-template-columns: minmax(0, 1fr); }
   .listrow, .listrow ul { grid-template-columns: minmax(0, 1fr); }
 }
 

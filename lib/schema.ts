@@ -39,6 +39,7 @@ export const schema: Field[] = [
       { key: "value", label: "Picture value", type: "number" },
       { key: "total", label: "Picture total", type: "number", help: "Used by squares" },
       T("caption", "Picture caption"),
+      { key: "scene", label: "Moving scene", type: "select", options: ["none", "Chat and budget", "Job filter", "Clinic day", "Linked documents"], help: "Personal projects on the home page" },
       U("demo", "Demo link"), U("github", "GitHub link"), U("website", "Website link"),
       B("featured", "Show on the home page"),
       B("draft", "Draft, hidden from visitors"),
