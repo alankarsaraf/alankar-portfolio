@@ -3,7 +3,7 @@
 import { tooMany } from "../../lib/limit";
 import { site } from "../content";
 
-export type Sent = { state: "idle" | "sent" | "error" | "mail"; message: string; mailto?: string };
+export type Sent = { state: "idle" | "sent" | "error" | "mail"; message: string; mailto?: string; gmail?: string };
 
 export async function send(_: Sent, form: FormData): Promise<Sent> {
   const get = (k: string, max: number) => String(form.get(k) ?? "").trim().slice(0, max);
@@ -19,7 +19,8 @@ export async function send(_: Sent, form: FormData): Promise<Sent> {
 
   const title = subject || `Message from ${name}`;
   const mailto = `mailto:${site.me.email}?subject=${encodeURIComponent(title)}&body=${encodeURIComponent(message)}`;
-  const byHand: Sent = { state: "mail", message: "The form couldn’t send this. Send it from your own email instead:", mailto };
+  const gmail = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(site.me.email)}&su=${encodeURIComponent(title)}&body=${encodeURIComponent(message)}`;
+  const byHand: Sent = { state: "mail", message: "One more step: your message is ready, but it has to go from your own email.", mailto, gmail };
   if (!process.env.RESEND_API_KEY) return byHand;
 
   try {

@@ -213,6 +213,10 @@ h2 > a:hover, h3 > a:hover { color: var(--ins); }
 .prose li + li { margin-top: 6px; }
 .post h1 { max-width: 18ch; }
 .post .prose { font-size: 1.1875rem; line-height: 1.7; }
+.withpic { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: clamp(28px, 5vw, 72px); align-items: start; margin-top: 32px; }
+.withpic .prose { margin-top: 0; }
+.postpic { position: sticky; top: 88px; font-size: 0.9375rem; }
+.postpic img { display: block; width: 100%; margin-bottom: 8px; border-radius: 4px; }
 .page .posts + h2, .page .lead + h2 { margin-top: 56px; }
 .posts { margin-top: 28px; }
 .posts article { display: grid; grid-template-columns: 3fr 9fr; gap: 8px 32px; padding: 26px 0; border-top: 1px solid var(--rule); }
@@ -246,11 +250,15 @@ h2 > a:hover, h3 > a:hover { color: var(--ins); }
 .form label { display: block; font-weight: 650; margin-bottom: 4px; }
 .form input, .form textarea { width: 100%; min-height: 48px; padding: 10px 12px; border: 2px solid #8d7f96; border-radius: 4px; background: var(--white); color: inherit; font: inherit; resize: vertical; }
 .formnote { margin-top: 12px; }
+.form .btns { margin-top: 12px; }
+.contact .form .btns .btn { background: var(--plum); border-color: var(--plum); color: var(--white); }
+.contact .form .btns .line { background: none; color: var(--plum); }
 .formnote:empty { display: none; }
 .trap { position: absolute; left: -9999px; }
 
 @media (max-width: 900px) {
-  .hero .wrap, .case, .projects, .own, .grid, .detail, .split, .example { grid-template-columns: minmax(0, 1fr); }
+  .hero .wrap, .case, .projects, .own, .grid, .detail, .split, .example, .withpic { grid-template-columns: minmax(0, 1fr); }
+  .postpic { position: static; order: -1; max-width: 420px; }
   .listrow, .listrow ul { grid-template-columns: minmax(0, 1fr); }
 }
 

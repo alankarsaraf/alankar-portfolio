@@ -9,9 +9,11 @@ const text = localFont({ src: "./fonts/atkinson.woff2", variable: "--text", weig
 const { title, description } = site.me;
 
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "https://alankarsaraf.vercel.app"),
   title,
   description,
-  openGraph: { title, description, type: "website" },
+  openGraph: { title, description, type: "website", siteName: site.me.name },
+  twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = { themeColor: "#ffc928" };

@@ -53,6 +53,8 @@ export const schema: Field[] = [
       must(A("summary", "Summary")),
       L("tags", "Tags"),
       U("link", "Medium or LinkedIn link", "Fill this in if the post lives elsewhere. Otherwise write it below."),
+      { key: "image", label: "Picture", type: "image", help: "Shown beside the post. Only use pictures you made or may share." },
+      T("imageAlt", "Picture description", "Read out to people who can’t see it"),
       A("body", "Post", format),
       B("featured", "Feature at the top of the blog"),
       B("draft", "Draft, hidden from visitors"),

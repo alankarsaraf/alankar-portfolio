@@ -5,7 +5,7 @@
     "email": "alankarsaraf@gmail.com",
     "linkedin": "https://www.linkedin.com/in/alankarsaraf",
     "github": "https://github.com/alankarsaraf",
-    "resume": "",
+    "resume": "/AlankarSarafCV.pdf",
     "photo": "/uploads/alankar-saraf.webp",
     "photoStyle": "Framed",
     "cards": [
@@ -21,15 +21,15 @@
     "background": "Sprint board",
     "headline": "I turn vague asks into work a team can build.",
     "intro": "I work at Infosys in Pune. For 8 years in IT I’ve worked between clients and developers, and these days most of what I define is AI features and agents for online stores.",
-    "workTitle": "Work that shipped",
-    "proofTitle": "Trace your requirements to my evidence",
-    "proofText": "Business analysts keep a table that links every requirement to proof it was met. Here’s mine. Pick the role you’re hiring for.",
+    "workTitle": "Key work and results",
+    "proofTitle": "How I match your role",
+    "proofText": "Pick the role you’re hiring for to see what it needs and where I’ve done it.",
     "ownTitle": "Things I build after work",
     "ownText": "Writing specs for AI is easier when you’ve built with it. These all run on free tools.",
     "jobsTitle": "Experience",
     "jobsText": "I started out as an engineer rolling out ERP, and moved into business analysis in 2019.",
     "listsTitle": "Certificates, skills and education",
-    "contactTitle": "Send me the vague version.",
+    "contactTitle": "Get in touch",
     "contactText": "A role, a project or a half-formed idea. I’ll reply with questions."
   },
   "asks": [
@@ -313,7 +313,25 @@
       "draft": false
     }
   ],
-  "posts": [],
+  "posts": [
+    {
+      "title": "An AI Learning Roadmap for Business Analysts",
+      "date": "2026-12-30",
+      "summary": "Eight phases, from AI basics to a portfolio of your own, and what I’d focus on in each one.",
+      "tags": [
+        "AI",
+        "Business analysis",
+        "Learning"
+      ],
+      "link": "",
+      "image": "/uploads/ai-learning-roadmap-for-bas.webp",
+      "imageAlt": "AI learning roadmap for business analysts in eight phases: AI foundations, prompting as a BA skill, core BA deliverables, tech skills and AI, testing and UAT, stakeholder communication, AI ethics and risk, and AI-BA portfolio.",
+      "body": "AI won’t take over the business analyst’s job, but it does change what a good one can do in a day. This roadmap splits the learning into eight phases. Here’s what I’d focus on in each, based on my own work with AI features and agents.\n\n## Phase 1: AI foundations\nLearn what the models do well, where they fail and why they sometimes make things up. You don’t need the maths. You need to know the difference between generative AI, which writes something new, and traditional AI, which ranks, sorts or predicts. Semantic search and product descriptions are both called AI, but they need very different requirements.\n\n## Phase 2: Prompting as a BA skill\nA good prompt looks a lot like a good requirement: context, the task, the rules and an example of the result you want. If you can write a clear user story, you’re already halfway there.\n\n- Say who the answer is for\n- Give the real input, not a description of it\n- Say what to do when information is missing\n\n## Phase 3: Core BA deliverables\nUse AI for the first draft of user stories, process flows and requirement documents. Then do the part it can’t: check it against what the client said. A draft that reads well can still be wrong.\n\n## Phase 4: Tech skills and AI\nLearn enough to talk to engineers without a translator. For me that meant testing APIs in Postman, and learning how an agent uses tools through MCP. Writing the spec for a tool an agent will call teaches you to be exact, because the agent does what the spec says, not what you meant.\n\n## Phase 5: Testing and UAT\nAI is good at suggesting test scenarios you missed. But testing an AI feature is different, because the same input can give a different answer. Decide what you’ll measure before you start:\n\n- Accuracy and completeness\n- Relevance and readability\n- Made-up content\n- Response time and cost\n\n## Phase 6: Stakeholder communication\nUse AI to turn a long document into a short summary, or to explain a technical limit in plain words. Then say it in your own voice. People trust the person in the room, not the summary.\n\n## Phase 7: AI ethics and risk\nAsk these early, not in the last week before release. What data are we sending, and to whom? Who approves the output? What happens when it’s wrong? I like acceptance criteria that cover what should work and also what should fail safely.\n\n## Phase 8: Your AI portfolio\nBuild something small that you’ll use yourself. I made an expense agent, a job agent and other tools after work, all on free plans. I learned more from fixing them than from reading about AI.\n\n## Where to start\nDon’t try all eight at once. Pick one task you do every week, use AI for the first draft, and note what you had to correct. That list of corrections is your real roadmap.",
+      "featured": true,
+      "draft": false,
+      "slug": "ai-learning-roadmap-for-business-analysts"
+    }
+  ],
   "proof": [
     {
       "need": "Get clear requirements from many stakeholders",

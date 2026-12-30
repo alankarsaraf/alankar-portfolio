@@ -12,7 +12,7 @@
 4. Open `/admin` on your live address. Each save is a commit, and Vercel rebuilds the site from it.
 
 ## Contact form
-Add `RESEND_API_KEY` to get messages by email. Resend's test sender only delivers to the email of your own Resend account, so that must match the email in Profile. Without the key, the form opens the visitor's email app instead.
+Add `RESEND_API_KEY` in Vercel (Settings, Environment Variables) and redeploy to get messages by email. Resend's test sender only delivers to the email of your own Resend account, so that must match the email in Profile. Without the key, the form offers Gmail or the visitor's email app instead.
 
 ## Good to know
 - After editing online, run `git pull` before you change code on your computer.

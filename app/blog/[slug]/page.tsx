@@ -25,7 +25,16 @@ export default async function PostPage({ params }: Props) {
         <p><Link href="/blog">All posts</Link></p>
         <h1>{p.title}</h1>
         <p className="muted meta">{when(p.date)}, {minutes(p.body)} min read</p>
-        <Prose text={p.body} />
+        <div className={p.image ? "withpic" : ""}>
+          <Prose text={p.body} />
+          {p.image && (
+            <a className="postpic" href={p.image} target="_blank" rel="noreferrer">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={p.image} alt={p.imageAlt} />
+              Open the full picture
+            </a>
+          )}
+        </div>
       </article>
     </Shell>
   );

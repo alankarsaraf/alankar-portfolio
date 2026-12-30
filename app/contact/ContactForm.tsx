@@ -25,8 +25,14 @@ export default function ContactForm() {
       <div className="wide">
         <button className="btn" disabled={busy}>{busy ? "Sending" : "Send message"}</button>
         <p className="formnote" role="alert">
-          {r.message} {r.mailto && <a href={r.mailto}>Open it in my email app</a>}
+          {r.message}
         </p>
+        {r.mailto && (
+          <p className="btns">
+            <a className="btn" href={r.gmail} target="_blank" rel="noreferrer">Send with Gmail</a>
+            <a className="btn line" href={r.mailto}>Use my email app</a>
+          </p>
+        )}
       </div>
     </form>
   );

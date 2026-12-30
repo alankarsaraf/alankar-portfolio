@@ -8,7 +8,7 @@ export type Project = {
 };
 export type Post = {
   slug: string; title: string; date: string; summary: string; tags: string[];
-  link: string; body: string; featured: boolean; draft: boolean;
+  link: string; image: string; imageAlt: string; body: string; featured: boolean; draft: boolean;
 };
 export type Ask = {
   tab: string; from: string; raw: string; notes: string[];
