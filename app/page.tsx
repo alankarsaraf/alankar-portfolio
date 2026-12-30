@@ -1,69 +1,151 @@
-import Image from "next/image";
+import Link from "next/link";
+import { ROLES } from "../lib/schema";
+import Background from "./components/Background";
+import Example from "./components/Example";
+import Picture, { Flow } from "./components/Picture";
+import Portrait from "./components/Portrait";
+import Posts from "./components/Posts";
+import Proof from "./components/Proof";
+import Refine from "./components/Refine";
+import Shell from "./components/Shell";
+import { site } from "./content";
 
 export default function Home() {
+  const { me, home, asks, projects, posts, proof, jobs, achievements, testimonials, lists } = site;
+  const work = projects.filter((p) => p.featured && p.kind === "Work");
+  const own = projects.filter((p) => p.featured && p.kind === "Personal");
+  const rows = achievements.length ? [{ title: "Achievements", items: achievements.map((a) => [a.title, a.text].filter(Boolean).join(": ")) }, ...lists] : lists;
+  const roles = ROLES.filter((r) => proof.some((p) => p.roles.includes(r)));
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <Shell at="/">
+      <section className="hero">
+        <Background look={home.background} />
+        <div className="wrap">
+          <div>
+            <h1>{me.name}</h1>
+            {me.role && <p className="role">{me.role}</p>}
+            <p className="tagline">{home.headline}</p>
+            <p className="lead">{home.intro}</p>
+            <p className="btns">
+              <Link className="btn" href="/contact">Contact me</Link>
+              {me.linkedin && <a className="btn line" href={me.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>}
+              {me.resume && <a className="btn line" href={me.resume} download>Download resume</a>}
+            </p>
+          </div>
+          {me.photo ? <Portrait me={me} /> : asks.length > 0 && <Refine asks={asks} title />}
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      {me.photo && asks.length > 0 && <Example asks={asks} />}
+
+      {work.length > 0 && (
+        <section className="wrap">
+          <h2>{home.workTitle}</h2>
+          {work.map((p, i) => (
+            <article className="case" key={p.slug}>
+              <Picture p={p} tone={i} />
+              <div>
+                <h3><Link href={`/projects/${p.slug}`}>{p.name}</Link></h3>
+                <p className="muted">{p.where}</p>
+                <p>{p.summary}</p>
+                <p className="result">{p.result}</p>
+              </div>
+            </article>
+          ))}
+        </section>
+      )}
+
+      {roles.length > 0 && (
+        <section className="tint">
+          <div className="wrap">
+            <h2>{home.proofTitle}</h2>
+            <p className="lead">{home.proofText}</p>
+            <Proof proof={proof} roles={roles} />
+          </div>
+        </section>
+      )}
+
+      {own.length > 0 && (
+        <section className="wrap">
+          <h2>{home.ownTitle}</h2>
+          <p className="lead">{home.ownText}</p>
+          <div className="projects">
+            {own.map((p) => (
+              <article key={p.slug}>
+                <h3><Link href={`/projects/${p.slug}`}>{p.name}</Link></h3>
+                <p className="muted">{p.status}</p>
+                <p>{p.summary}</p>
+                <Flow p={p} />
+                <p className="muted">Built with {p.tags.join(", ")}</p>
+              </article>
+            ))}
+          </div>
+          <p className="btns"><Link className="btn line" href="/projects">See all projects</Link></p>
+        </section>
+      )}
+
+      <section className="jobs">
+        <div className="wrap">
+          <h2>{home.jobsTitle}</h2>
+          <p className="lead">{home.jobsText}</p>
+          {jobs.map((j, i) => (
+            <details key={j.company + j.dates} open={i === 0}>
+              <summary>
+                <span className="co">{j.company}</span>
+                <span>{j.role}</span>
+                <span className="when">{j.dates}</span>
+              </summary>
+              <ul>{j.points.map((p) => <li key={p}>{p}</li>)}</ul>
+            </details>
+          ))}
         </div>
-      </main>
-    </div>
+      </section>
+
+      {rows.length > 0 && (
+        <section className="wrap">
+          <h2>{home.listsTitle}</h2>
+          {rows.map((l) => (
+            <div className="listrow" key={l.title}>
+              <h3>{l.title}</h3>
+              <ul>{l.items.map((x) => <li key={x}>{x}</li>)}</ul>
+            </div>
+          ))}
+        </section>
+      )}
+
+      {testimonials.length > 0 && (
+        <section className="tint">
+          <div className="wrap">
+            <h2>What people I’ve worked with say</h2>
+            <div className="projects">
+              {testimonials.map((t) => (
+                <figure key={t.name}>
+                  <blockquote>{t.quote}</blockquote>
+                  <figcaption>{t.link ? <a href={t.link} target="_blank" rel="noreferrer">{t.name}</a> : t.name}{t.role && `, ${t.role}`}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {posts.length > 0 && (
+        <section className="wrap">
+          <h2>Recent posts</h2>
+          <Posts posts={posts.slice(0, 2)} />
+          <p className="btns"><Link className="btn line" href="/blog">See all posts</Link></p>
+        </section>
+      )}
+
+      <section className="contact">
+        <Background look={home.background} />
+        <div className="wrap">
+          <h2>{home.contactTitle}</h2>
+          <p className="lead">{home.contactText}</p>
+          <p className="btns"><Link className="btn" href="/contact">Contact me</Link></p>
+        </div>
+      </section>
+    </Shell>
   );
 }

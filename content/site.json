@@ -1,0 +1,504 @@
+{
+  "me": {
+    "name": "Alankar Saraf",
+    "role": "Senior Business Analyst",
+    "email": "alankarsaraf@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/alankarsaraf",
+    "github": "https://github.com/alankarsaraf",
+    "resume": "",
+    "photo": "/uploads/alankar-saraf.webp",
+    "photoStyle": "Framed",
+    "cards": [
+      "8 years in IT",
+      "300+ AI tool specs written",
+      "Certified Product Owner (PSPO I)"
+    ],
+    "title": "Alankar Saraf, Senior Business Analyst",
+    "description": "Senior Business Analyst in Pune working on agentic AI, GenAI and e-commerce. See how I turn a vague ask into work a team can build.",
+    "place": "Pune, India"
+  },
+  "home": {
+    "background": "Sprint board",
+    "headline": "I turn vague asks into work a team can build.",
+    "intro": "I work at Infosys in Pune. For 8 years in IT I’ve worked between clients and developers, and these days most of what I define is AI features and agents for online stores.",
+    "workTitle": "Work that shipped",
+    "proofTitle": "Trace your requirements to my evidence",
+    "proofText": "Business analysts keep a table that links every requirement to proof it was met. Here’s mine. Pick the role you’re hiring for.",
+    "ownTitle": "Things I build after work",
+    "ownText": "Writing specs for AI is easier when you’ve built with it. These all run on free tools.",
+    "jobsTitle": "Experience",
+    "jobsText": "I started out as an engineer rolling out ERP, and moved into business analysis in 2019.",
+    "listsTitle": "Certificates, skills and education",
+    "contactTitle": "Send me the vague version.",
+    "contactText": "A role, a project or a half-formed idea. I’ll reply with questions."
+  },
+  "asks": [
+    {
+      "tab": "product descriptions written by AI",
+      "from": "Head of catalogue",
+      "raw": "Can AI just write all our product descriptions? The team is drowning. Needed ASAP.",
+      "notes": [
+        "If a description is wrong, who is responsible?",
+        "How many do you write a week, and how long does each one take?",
+        "When do you need it, and what happens on that date?"
+      ],
+      "story": "As a catalogue manager, I want a draft description built from a product’s attributes, so that I edit instead of starting from a blank page.",
+      "passes": "Attributes are filled in. I ask for a draft and get one I can edit and approve.",
+      "fails": "Attributes are missing. I’m told which ones to fill in, and nothing is made up."
+    },
+    {
+      "tab": "store pickup for online orders",
+      "from": "Sales lead",
+      "raw": "We need store pickup, same as everyone else. Should be a small change.",
+      "notes": [
+        "How up to date is each store’s stock count?",
+        "Who in the store packs the order, and how do they find out?",
+        "Can we launch without returns to the store?"
+      ],
+      "story": "As a shopper, I want to collect my order from a store that has it in stock, so that I don’t wait for delivery.",
+      "passes": "My store has the item. I choose pickup and see when it will be ready.",
+      "fails": "It sells out before I pay. I’m told at checkout and offered delivery or another store."
+    },
+    {
+      "tab": "promotions set up by an AI agent",
+      "from": "Marketing manager",
+      "raw": "Let the AI agent run our promotions. Fully automatic, no more manual work.",
+      "notes": [
+        "Which actions may the agent take on its own: create, edit or delete?",
+        "What’s the worst discount it could set by mistake?",
+        "If a promotion looks wrong, how do we see who or what made it?"
+      ],
+      "story": "As a marketing manager, I want to describe a promotion in plain words, so that I don’t build the rule field by field.",
+      "passes": "I describe an offer. The agent shows the rule it will create and waits for my yes.",
+      "fails": "My request clashes with a live offer. The agent names the clash and creates nothing."
+    }
+  ],
+  "projects": [
+    {
+      "slug": "commerce-agents",
+      "name": "Agents that run the store’s back office",
+      "kind": "Work",
+      "status": "",
+      "where": "Infosys Equinox, a digital commerce platform",
+      "summary": "I own the specs for the tools the agents use: 300+ MCP tools that create, read, update and delete records across all 27 Equinox admin microservices.",
+      "result": "Autonomous agents now run complex admin operations, with 80% less manual effort.",
+      "tags": [
+        "Agentic AI",
+        "MCP",
+        "Azure OpenAI"
+      ],
+      "flow": [],
+      "details": "## My part\n- Defined the spec for each tool an agent can call, covering create, read, update and delete\n- Wrote the user stories and acceptance criteria, for what should work and what should fail safely\n- Checked the output before sign-off\n\n## Agents on the platform\n- Product description generator\n- Promotion marketer\n- Merchandise agent\n- Dead inventory flagger",
+      "image": "",
+      "demo": "",
+      "github": "",
+      "website": "",
+      "picture": "squares",
+      "value": 27,
+      "total": 27,
+      "caption": "One square per admin microservice. All 27 are covered.",
+      "featured": true,
+      "draft": false
+    },
+    {
+      "slug": "catalogue-genai",
+      "name": "GenAI for the people who fill the catalogue",
+      "kind": "Work",
+      "status": "",
+      "where": "Infosys Equinox",
+      "summary": "I defined the features: product descriptions, attribute suggestions, review summaries, product scoring, keyword extraction and proximity promotions. I also evaluated and finalised the Azure OpenAI models, from proof of concept to UAT.",
+      "result": "Up to 70% less manual effort, and faster content delivery for clients.",
+      "tags": [
+        "Generative AI",
+        "Azure OpenAI",
+        "Prompt engineering"
+      ],
+      "flow": [],
+      "details": "## How I judged the output\n- Accuracy and completeness\n- Relevance and readability\n- Made-up content\n- Response time and cost\n\n## My part\n- Set the evaluation measures and ran the proof of concept\n- Worked on prompt design\n- Wrote the user stories and validated them in UAT",
+      "image": "",
+      "demo": "",
+      "github": "",
+      "website": "",
+      "picture": "bar",
+      "value": 70,
+      "total": 100,
+      "caption": "Manual effort on catalogue content, at best",
+      "featured": true,
+      "draft": false
+    },
+    {
+      "slug": "release-delivery",
+      "name": "Getting releases over the line",
+      "kind": "Work",
+      "status": "",
+      "where": "Infosys, for 7+ clients",
+      "summary": "I was the first person clients called. I gathered the requirements, wrote about 100 user stories a quarter, planned UAT and ran 50+ demos and training sessions.",
+      "result": "20+ go-lives and deployments, with a team of 15+ across dev, QA, design, DevOps and infra.",
+      "tags": [
+        "UAT",
+        "User stories",
+        "Azure DevOps",
+        "Jira"
+      ],
+      "flow": [],
+      "details": "## My part\n- Epics, process flows and functional specs across 20+ releases\n- System testing, UAT planning and sprint-level test scenarios\n- Defect resolution and client queries after go-live",
+      "image": "",
+      "demo": "",
+      "github": "",
+      "website": "",
+      "picture": "flags",
+      "value": 20,
+      "total": 20,
+      "caption": "One flag per go-live. I stopped at 20.",
+      "featured": true,
+      "draft": false
+    },
+    {
+      "slug": "proposals",
+      "name": "Proposals that turned into projects",
+      "kind": "Work",
+      "status": "",
+      "where": "NeoSOFT Technologies",
+      "summary": "I put together 50+ proposals with resource plans, Gantt charts and tech recommendations, then managed 40+ web and mobile projects.",
+      "result": "80% of proposals converted, for $400K in total project value.",
+      "tags": [
+        "Proposals",
+        "BRD",
+        "Wireframes"
+      ],
+      "flow": [],
+      "details": "## My part\n- 50+ BRDs, SRS documents, wireframes and workflows across 5+ domains\n- Client demos, UAT, go-live and post-launch support for 30+ projects",
+      "image": "",
+      "demo": "",
+      "github": "",
+      "website": "",
+      "picture": "squares",
+      "value": 8,
+      "total": 10,
+      "caption": "8 in 10 proposals became projects.",
+      "featured": true,
+      "draft": false
+    },
+    {
+      "slug": "expense-agent",
+      "name": "Expense agent",
+      "kind": "Personal",
+      "status": "Live, in daily use",
+      "where": "",
+      "summary": "I text a Telegram bot what I spent. It logs the amount and tells me where my budget stands. A dashboard shows trends, answers questions about my spending and handles several users.",
+      "result": "",
+      "tags": [
+        "React",
+        "Supabase",
+        "Gemini",
+        "Vercel"
+      ],
+      "flow": [
+        "Text the bot",
+        "Gemini reads it",
+        "Expense is saved",
+        "Budget reply"
+      ],
+      "details": "## What it does\n- Logs expenses from a Telegram message\n- Checks each one against the monthly budget\n- Shows budget against actual, and trends over six months\n- Answers plain questions about spending, using only the logged data\n- Imports from Excel or CSV, and exports to Excel or PDF\n- Installs on a phone like an app",
+      "image": "",
+      "demo": "",
+      "github": "",
+      "website": "",
+      "picture": "none",
+      "value": 0,
+      "total": 0,
+      "caption": "",
+      "featured": true,
+      "draft": false
+    },
+    {
+      "slug": "job-agent",
+      "name": "Job agent",
+      "kind": "Personal",
+      "status": "Working, still growing",
+      "where": "",
+      "summary": "Finds Senior BA, Product Owner and Product Manager openings, keeps only the strong fits and tailors my resume to each one.",
+      "result": "",
+      "tags": [
+        "Python",
+        "Streamlit",
+        "Gemini"
+      ],
+      "flow": [
+        "Find openings",
+        "Keep strong fits",
+        "Tailor the resume",
+        "I review and apply"
+      ],
+      "details": "## Rules I set for it\n- Recommend only strong fits, not every matching title\n- Never drop or reorder a resume point\n- Keep the original resume format",
+      "image": "",
+      "demo": "",
+      "github": "",
+      "website": "",
+      "picture": "none",
+      "value": 0,
+      "total": 0,
+      "caption": "",
+      "featured": true,
+      "draft": false
+    },
+    {
+      "slug": "clinic-management",
+      "name": "Clinic management system",
+      "kind": "Personal",
+      "status": "Deployed",
+      "where": "",
+      "summary": "One login page, three roles. Reception books appointments, the doctor writes prescriptions, and the Ayurveda side has its own six-step consultation.",
+      "result": "",
+      "tags": [
+        "Supabase",
+        "Cloudflare Workers"
+      ],
+      "flow": [
+        "Book",
+        "Consult",
+        "Prescribe",
+        "Print"
+      ],
+      "details": "## What each role gets\n- Reception: dashboard, appointments and patients\n- Doctor: medical history, prescriptions, fees and staff\n- Ayurveda: a six-step consultation that ends in a printed prescription",
+      "image": "",
+      "demo": "",
+      "github": "",
+      "website": "",
+      "picture": "none",
+      "value": 0,
+      "total": 0,
+      "caption": "",
+      "featured": true,
+      "draft": false
+    },
+    {
+      "slug": "ba-copilot",
+      "name": "BA Copilot",
+      "kind": "Personal",
+      "status": "In progress",
+      "where": "",
+      "summary": "An assistant for everyday business analyst work. It uses RAG and an agent with skills you can add.",
+      "result": "",
+      "tags": [
+        "Next.js",
+        "FastAPI",
+        "Postgres",
+        "pgvector"
+      ],
+      "flow": [
+        "Add documents",
+        "Ask",
+        "Agent picks a skill",
+        "Draft to edit"
+      ],
+      "details": "## What I’m building\n- Answers drawn from your own project documents\n- Skills you can add for tasks you repeat\n- Separate accounts, so other analysts can use it too",
+      "image": "",
+      "demo": "",
+      "github": "",
+      "website": "",
+      "picture": "none",
+      "value": 0,
+      "total": 0,
+      "caption": "",
+      "featured": true,
+      "draft": false
+    }
+  ],
+  "posts": [],
+  "proof": [
+    {
+      "need": "Get clear requirements from many stakeholders",
+      "evidence": "Gathered requirements across 7+ clients through workshops and discovery sessions.",
+      "where": "Infosys",
+      "roles": [
+        "Senior Business Analyst",
+        "Product Owner",
+        "Product Manager"
+      ]
+    },
+    {
+      "need": "Own and order a backlog",
+      "evidence": "Run product and sprint backlogs, ordered by client need. Certified PSPO I and Infosys Certified Product Owner.",
+      "where": "Infosys",
+      "roles": [
+        "Product Owner",
+        "Product Manager"
+      ]
+    },
+    {
+      "need": "Write stories a team can pick up",
+      "evidence": "About 100 user stories a quarter. Acceptance criteria cover what should work and what should fail safely.",
+      "where": "Infosys",
+      "roles": [
+        "Senior Business Analyst",
+        "Product Owner"
+      ]
+    },
+    {
+      "need": "Write BRDs and SRS documents",
+      "evidence": "50+ BRDs, SRS documents, wireframes and workflows across 5+ domains.",
+      "where": "NeoSOFT",
+      "roles": [
+        "Senior Business Analyst"
+      ]
+    },
+    {
+      "need": "Ship AI features, not just talk about them",
+      "evidence": "GenAI and agentic features on a live commerce platform, checked for accuracy, completeness and made-up content.",
+      "where": "Infosys",
+      "roles": [
+        "Senior Business Analyst",
+        "Product Owner",
+        "Product Manager"
+      ]
+    },
+    {
+      "need": "Hold your own with engineers",
+      "evidence": "Specified 300+ MCP tools. Test REST APIs in Postman.",
+      "where": "Infosys",
+      "roles": [
+        "Senior Business Analyst",
+        "Product Owner",
+        "Product Manager"
+      ]
+    },
+    {
+      "need": "Plan testing and sign off releases",
+      "evidence": "Led system testing, UAT planning and defect resolution across 20+ releases.",
+      "where": "Infosys",
+      "roles": [
+        "Senior Business Analyst",
+        "Product Owner"
+      ]
+    },
+    {
+      "need": "Decide with data",
+      "evidence": "5+ AWS QuickSight dashboards on product and promotion performance, plus funnel drop-offs in Google Analytics.",
+      "where": "Infosys",
+      "roles": [
+        "Senior Business Analyst",
+        "Product Owner",
+        "Product Manager"
+      ]
+    },
+    {
+      "need": "Map processes and close gaps",
+      "evidence": "Directed an ERP implementation across 4 modules for 50+ users.",
+      "where": "Kinetic Green",
+      "roles": [
+        "Senior Business Analyst"
+      ]
+    },
+    {
+      "need": "Plan roadmaps and releases",
+      "evidence": "Written roadmaps, release plans and user guides, then tracked how features did after release.",
+      "where": "Infosys",
+      "roles": [
+        "Product Owner",
+        "Product Manager"
+      ]
+    },
+    {
+      "need": "Understand users first-hand",
+      "evidence": "Built personas, user flows and journey maps, and run user testing.",
+      "where": "Across roles",
+      "roles": [
+        "Product Manager"
+      ]
+    },
+    {
+      "need": "Make the business case",
+      "evidence": "Business proposals that helped secure deals worth ₹85M.",
+      "where": "Kinetic Green",
+      "roles": [
+        "Product Manager"
+      ]
+    }
+  ],
+  "jobs": [
+    {
+      "company": "Infosys",
+      "role": "Senior Business Analyst",
+      "dates": "Apr 2022 to now",
+      "points": [
+        "Defined GenAI features (auto product descriptions, attribute suggestions, review summarization, product scoring, keyword extraction, proximity promotion), cutting manual effort by up to 70% and speeding up content delivery for clients.",
+        "Owned MCP-driven Agentic AI development by defining specs for 300+ tools covering CRUD operations across all 27 Equinox admin microservices.",
+        "Facilitated Agentic AI capabilities in Equinox, enabling autonomous agents to run complex admin operations and cutting manual effort by 80%.",
+        "Gathered requirements from stakeholders across 7+ clients and aligned workflows with business goals.",
+        "Served as primary point of contact across 20+ go-lives and deployments, resolving client queries and issues.",
+        "Performed business data analysis using 5+ AWS QuickSight dashboards, delivering insights on product and promotion performance.",
+        "Created and maintained epics, ~100 user stories per quarter, process flows and functional specs across 20+ releases.",
+        "Led system testing, UAT planning, sprint-level test scenarios and defect resolution to meet client expectations.",
+        "Conducted 50+ client demos and training sessions, ensuring smooth adoption of new features.",
+        "Collaborated with a 15+ member team across dev, QA, design, DevOps and infra to improve workflows and delivery."
+      ]
+    },
+    {
+      "company": "NeoSOFT Technologies",
+      "role": "Business Analyst",
+      "dates": "Jun 2019 to Apr 2022",
+      "points": [
+        "Achieved $400K in total project value by strategizing and managing 40+ web and mobile projects.",
+        "Spearheaded requirement analysis, delivering 50+ BRDs, SRS documents, wireframes and workflows across 5+ domains ensuring clear alignment between client needs and technical solutions.",
+        "Orchestrated 50+ project proposals with resource plans, Gantt charts and tech recommendations, achieving 80% conversion.",
+        "Directed client demos, UAT, go-live and post-launch support for 30+ projects, improving adoption and satisfaction."
+      ]
+    },
+    {
+      "company": "HN Web Marketing",
+      "role": "Business Analyst",
+      "dates": "Jan 2019 to Apr 2019",
+      "points": [
+        "Analysed client requirements and authored FRDs for 10+ Agile and Waterfall projects, aligning business goals with technical execution.",
+        "Collaborated with cross-functional teams and facilitated agile ceremonies for 5+ teams, improving delivery efficiency.",
+        "Generated $120K in total project value by converting 6+ project proposals into web and mobile initiatives."
+      ]
+    },
+    {
+      "company": "Kinetic Green Energy & Power Solution Ltd.",
+      "role": "Senior Engineer",
+      "dates": "Nov 2015 to Jan 2019",
+      "points": [
+        "Directed end-to-end ERP implementation across 4 modules for 50+ users, streamlining operations and process efficiency.",
+        "Strategized and crafted business proposals that helped secure deals worth ₹85M.",
+        "Assessed business needs and led the development of a mobile app for real-time vehicle operations tracking, improving visibility and control."
+      ]
+    }
+  ],
+  "achievements": [],
+  "testimonials": [],
+  "lists": [
+    {
+      "title": "Certificates",
+      "items": [
+        "Claude Certified Associate, Foundation",
+        "Professional Scrum Product Owner I, Scrum.org",
+        "AI for Product Management, Pendo.io",
+        "Infosys Certified Product Owner",
+        "Infosys Certified, Generative AI landscape",
+        "Infosys Certified, Infosys Equinox Professional",
+        "Infosys Certified, Digital Commerce Professional",
+        "Infosys Certified, Practicing Scrum",
+        "Scrum Fundamental certificate"
+      ]
+    },
+    {
+      "title": "Tools and methods",
+      "items": [
+        "Azure OpenAI, GPT models, MCP, prompt engineering, n8n",
+        "Azure DevOps, Jira, Asana, Confluence",
+        "Figma, Miro, Axure, Balsamiq",
+        "AWS QuickSight, Google Analytics, Postman",
+        "Agile, Scrum, Kanban, Waterfall"
+      ]
+    },
+    {
+      "title": "Education",
+      "items": [
+        "PGDM, Operations Management, MIT University, Pune",
+        "Bachelor of Engineering, Swami Vivekanand College Of Engineering, Indore"
+      ]
+    }
+  ]
+}
